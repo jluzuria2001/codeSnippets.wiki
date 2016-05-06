@@ -1,6 +1,6 @@
 Welcome to the codeSnippets wiki!
 
-# Share your Public Key with the other well-know computers
+# Share your Public Key with the other well-known hosts
 
 1. Generate it
 
