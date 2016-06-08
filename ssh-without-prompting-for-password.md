@@ -1,3 +1,5 @@
+Para validarnos mediante clave pública y no por contraseña, procederemos a generar la clave pública:
+
 Verify that local-host and remote-host is running openSSH
 
 ```
@@ -60,3 +62,6 @@ and changing the option of `PermitRootLogin` from no to yes.
 
 Don't forget to restart `sshd` so that it reads the modified config file. 
 Do this only if you want to use the root login.
+
+
+Una vez arrancados los servidores, ya deberíamos poder accederlos mediante ssh. 
