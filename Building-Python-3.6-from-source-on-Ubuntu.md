@@ -36,19 +36,18 @@ Once the above is finished, you could invoke the new Python interpreter with:
 
     python3.6
 
-**python3** will invoke the system Python version, 3.5.
+**python3** will invoke the system Python version, 3.6.
 
 Time to write a **small test program**:
 
     import sys
  
-    name = "I am a Programmer"
+    name = "blablabla"
     print(f"Hello {name}, from Python version {sys.version}")
 
 If you run the above code on your machine, you would see something like:
 
     $ python3.6 test.py
-    Hello I am a Programmer, from Python version 3.6.1 (default, Jun 30 2017, 11:52:56)
-    [GCC 6.3.0 20170516]
+    Hello George of the Jungle, from Python version 3.6.3 (default, Nov 30 2017, 03:17:10) 
+    [GCC 7.2.0]
     $
-
