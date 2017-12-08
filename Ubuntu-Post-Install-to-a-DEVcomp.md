@@ -1,4 +1,11 @@
+#### From the repos
+```
+$ sudo apt-get install net-tools 	#(194kb)`
+$ sudo apt-get install python3-tk
+```
+
 #### Where you have an installer
+
 * chrome (46mb)
 * visual studio code (44mb)
 * sqlworkbench (23mb)
@@ -12,8 +19,6 @@
    $ sudo /opt/lampp/lampp start
    ```
 
-
-   `$ sudo apt-get install net-tools 	#(194kb)`
 
 #### GIT
 
