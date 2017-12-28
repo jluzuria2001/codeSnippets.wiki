@@ -14,7 +14,7 @@
 
 ***
 
-* Select the **VM** you have just** created**
+* Select the **VM** you have just **created**
 * Go to “Virtual Machine **Settings**”
 * Select Hard Disk and click on **Remove** (Now click on **Add**)
 1. Select the **Hard Disk option**
@@ -26,4 +26,4 @@
 
 ***
 
-* Now click on OK and you are** ready to use your VM**
+* Now click on OK and you are **ready to use your VM**
